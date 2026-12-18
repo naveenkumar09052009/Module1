@@ -32,4 +32,4 @@ print(d)
 
 
 ## Result
-Thus the given program compeleted successfully
+Thus the given program completed successfully
